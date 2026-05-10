@@ -1,0 +1,7 @@
+.pf1 .tab.vindication {
+  display: none;
+}
+
+.pf1 .tab.vindication.active {
+  display: block;
+}
